@@ -2,4 +2,6 @@ analysis/
 data/
 submission/
 *.pdf
+readme.txt
+.DS_Store
 
